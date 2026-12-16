@@ -10,7 +10,5 @@
   "minimumReleaseAge": "14 days",
   "minimumReleaseAgeBehaviour": "timestamp-optional",
   "internalChecksFilter": "strict",
-  "dependencyDashboard": {
-    "enabled": true
-  }
+  "dependencyDashboard": true
 }
