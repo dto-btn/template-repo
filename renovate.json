@@ -1,14 +1,15 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:best-practices",
-    ":semanticCommits",
-    ":semanticCommitTypeAll(chore)",
-    ":semanticCommitScope(deps)"
-  ],
+  "extends": ["config:best-practices", "mergeConfidence:all-badges"],
+  "baseBranchPatterns": ["main"],
+  "addLabels": ["renovate"],
+  "rebaseWhen": "behind-base-branch",
   "timezone": "America/Toronto",
   "minimumReleaseAge": "14 days",
-  "minimumReleaseAgeBehaviour": "timestamp-optional",
-  "internalChecksFilter": "strict",
-  "dependencyDashboard": true
+  "semanticCommits": "enabled",
+  "semanticCommitScope": "deps",
+  "semanticCommitType": "fix",
+  "dependencyDashboard": true,
+  "groupSingleUpdates": true,
+  "pruneStaleBranches": true
 }
