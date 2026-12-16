@@ -1,5 +1,5 @@
 ---
-name: PR Code Quality
+name: Code Quality
 
 on:
   pull_request:

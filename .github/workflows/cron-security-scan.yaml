@@ -1,6 +1,5 @@
 ---
-# push-trivy-scan.yaml
-name: Trivy Security Scan
+name: Security Scan
 
 on:
   schedule:
