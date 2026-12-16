@@ -92,8 +92,8 @@ jobs:
           ENABLE_GITHUB_ACTIONS_STEP_SUMMARY: true
           REMOVE_ANSI_COLOR_CODES_FROM_OUTPUT: true
           MULTI_STATUS: false
-          NO_COLOR: '1'
-          FORCE_COLOR: '0'
+          NO_COLOR: "1"
+          FORCE_COLOR: "0"
           TERM: dumb
 
   pr-secret-scan:
@@ -116,7 +116,7 @@ jobs:
         id: trufflehog
         shell: bash
         env:
-          TRUFFLEHOG_VERSION: '3.99.7@sha256:0d003fc3abc4e1565eca8462b992001314de51451e96e3c44de80d116794d5d1'
+          TRUFFLEHOG_VERSION: "3.99.7@sha256:0d003fc3abc4e1565eca8462b992001314de51451e96e3c44de80d116794d5d1"
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
