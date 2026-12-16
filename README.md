@@ -1,4 +1,4 @@
-### ![guest-inviter-service](https://github.com/dto-btn/template-repo)
+### [Welcome](https://github.com/dto-btn/template-repo)
 
 ![GitHub stars](https://img.shields.io/github/stars/dto-btn/template-repo?style=social)
 ![GitHub forks](https://img.shields.io/github/forks/dto-btn/template-repo?style=social)
