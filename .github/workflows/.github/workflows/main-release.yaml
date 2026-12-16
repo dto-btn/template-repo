@@ -1,3 +1,4 @@
+---
 name: Release Please
 
 on:
@@ -8,7 +9,7 @@ on:
       - "project/**"
       - ".release-please-manifest.json"
       - ".release-please-config.json"
-      - ".github/workflows/main-release-please.yaml"
+      - ".github/workflows/main-release.yaml"
   workflow_dispatch:
 
 permissions: {}
@@ -22,11 +23,17 @@ jobs:
     name: Release Please
     runs-on: ubuntu-latest
 
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+
     steps:
       - name: Release Please
+        id: release
         uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
         with:
-          token: ${{ steps.create_token.outputs.token }}
+          token: ${{ github.token }}
           target-branch: main
           config-file: .release-please-config.json
           manifest-file: .release-please-manifest.json
